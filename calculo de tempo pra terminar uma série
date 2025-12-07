@@ -1,6 +1,7 @@
 # sistema de cálculo de série
 import math
-nome_da_serie = input("Digite o nome da série: ")
+
+nome_da_série = input("Digite o nome da série: ")
 total_de_episodio = int(input("Digite o total de episódios: "))
 quantidade_de_temporada = int(input("Quantas temporadas tem?: "))
 episodio_atual = int(input("Qual episódio você está?: "))
@@ -9,24 +10,24 @@ episodio_por_dia = int(input("Você vê quantos episódios por dia?: "))
 
 # calcular quantos episódios faltam
 calcular = total_de_episodio - episodio_atual
+
 # verificar se a pessoa já terminou
 if episodio_atual >= total_de_episodio:
-    print("você já terminou essa série")
+    print("Você já terminou essa série!")
 else:
-  # aqui continua o cálculo normal
-  # calcular dias (arredondar por cima)
-  dia = calcular / episodio_por_dia
-  dia = math.ceil(dia)
+    # calcular dias (arredondar por cima)
+    dia = calcular / episodio_por_dia
+    dia = math.ceil(dia)
 
-  # calcular meses (arredondar por cima)
-  meses = dia / 30
-  meses = math.ceil(meses)
+    # calcular meses (arredondar por cima)
+    meses = dia / 30
+    meses = math.ceil(meses)
 
-  # calcular anos (arredondar normal)
-  ano = dia / 365
-  ano = round(ano)
+    # calcular anos (arredondar normal)
+    ano = dia / 365
+    ano = round(ano)
 
-  print(f"Faltam {calcular} episódios para terminar.")
-  print(f" você terminará em {dia} dias.")
-  print(f"{meses} meses.")
-  print(f"{ano} anos.")
+    print(f"Faltam {calcular} episódios para terminar.")
+    print(f"Você terminará em {dia} dias.")
+    print(f"{meses} meses.")
+    print(f"{ano} anos.")
