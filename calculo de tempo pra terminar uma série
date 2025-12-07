@@ -1,0 +1,30 @@
+# sistema de cálculo de série
+import math 
+
+nome_da_serie = input("Digite o nome da série: ")
+total_de_episodio = int(input("Digite o total de episódios: "))
+quantidade_de_temporada = int(input("Quantas temporadas tem?: "))
+episodio_atual = int(input("Qual episódio você está?: "))
+quantos_minutos_tem_cada_episodio = int(input("Quantos minutos tem cada episódio?: "))
+episodio_por_dia = int(input("Você vê quantos episódios por dia?: "))
+
+# calcular quantos episódios faltam 
+calculor = total_de_episodio - episodio_atual
+
+# calcular dias (arredondar por cima)
+dia = calculor / episodio_por_dia
+dia = math.ceil(dia)
+
+# calcular meses (arredondar por cima)
+meses = dia / 30
+meses = math.ceil(meses)
+
+# calcular anos (arredondar normal)
+ano = dia / 365
+ano = round(ano)
+
+print(f"Faltam {calculor} episódios para terminar.")
+print(f"Isso equivale a {dia} dias.")
+print(f"{meses} meses.")
+print(f"{ano} anos.")
+print("Para terminar.")
